@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دار السلامة</title>
+<style>
+    body { font-family: Arial, sans-serif; background-color: #eef7f6; color: #333; margin: 0; padding: 0; direction: rtl; }
+    header { background-color: #4aa3a1; color: white; text-align: center; padding: 50px 10px; }
+    header h1 { font-size: 2.5em; margin: 0; }
+    header p { font-size: 1.2em; margin-top: 10px; }
+    nav { text-align: center; margin: 25px 0; }
+    nav a { margin: 0 15px; text-decoration: none; color: #4aa3a1; font-weight: bold; font-size: 1.1em; transition: color 0.2s; }
+    nav a:hover { color: #196a63; }
+    section { padding: 25px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #2b7a78; text-align: center; margin-bottom: 20px; }
+    .services, .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .service, .photo { background-color: white; border-radius: 12px; flex: 1 1 220px; padding: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.12); text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .service:hover, .photo:hover { transform: scale(1.05); box-shadow: 0 6px 18px rgba(0,0,0,0.2); }
+    img { max-width: 100%; border-radius: 12px; margin-bottom: 10px; }
+    footer { background-color: #4aa3a1; color: white; text-align: center; padding: 30px; margin-top: 30px; }
+    input, textarea { width: 100%; padding: 12px; margin: 8px 0; border-radius: 6px; border: 1px solid #ccc; font-size: 1em; box-sizing: border-box; }
+    button { background-color: #2b7a78; color: white; padding: 12px 25px; border: none; border-radius: 6px; cursor: pointer; font-size: 1em; transition: background 0.2s; }
+    button:hover { background-color: #196a63; }
+    .confirmation { display: none; color: green; text-align: center; margin-top: 15px; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>دار السلامة</h1>
+    <p>بيت الراحة والرعاية لكبار السن</p>
+</header>
+
+<nav>
+    <a href="#services">خدماتنا</a>
+    <a href="#about">من نحن</a>
+    <a href="#gallery">معرض الصور</a>
+    <a href="#contact">اتصل بنا</a>
+</nav>
+
+<section id="services">
+    <h2>خدماتنا</h2>
+    <div class="services">
+        <div class="service">
+            <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&h=150" alt="رعاية صحية">
+            <h3>رعاية صحية يومية</h3>
+            <p>متابعة طبية مستمرة لضمان صحة نزلائنا.</p>
+        </div>
+        <div class="service">
+            <img src="https://images.pexels.com/photos/4057885/pexels-photo-4057885.jpeg?auto=compress&cs=tinysrgb&h=150" alt="تغذية صحية">
+            <h3>تغذية صحية</h3>
+            <p>وجبات متوازنة ومغذية يومياً.</p>
+        </div>
+        <div class="service">
+            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&h=150" alt="أنشطة">
+            <h3>أنشطة ترفيهية</h3>
+            <p>نشاطات اجتماعية وترفيهية لجميع كبار السن.</p>
+        </div>
+        <div class="service">
+            <img src="https://images.pexels.com/photos/3873646/pexels-photo-3873646.jpeg?auto=compress&cs=tinysrgb&h=150" alt="غرف مريحة">
+            <h3>غرف مريحة</h3>
+            <p>غرف مجهزة وآمنة للراحة والخصوصية.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>من نحن</h2>
+    <p style="max-width: 800px; margin: auto; text-align: center;">
+    دار السلامة مؤسسة رعاية تهدف لتقديم أفضل الخدمات لكبار السن بقيادة فريق محترف مؤهل في الرعاية الصحية والاجتماعية. قيمنا: الاحترام، الأمان، والاهتمام الشخصي.
+    </p>
+</section>
+
+<section id="gallery">
+    <h2>معرض الصور</h2>
+    <div class="gallery">
+        <div class="photo"><img src="https://images.pexels.com/photos/3184376/pexels-photo-3184376.jpeg?auto=compress&cs=tinysrgb&h=150" alt="صالون"></div>
+        <div class="photo"><img src="https://images.pexels.com/photos/3184420/pexels-photo-3184420.jpeg?auto=compress&cs=tinysrgb&h=150" alt="نشاطات"></div>
+        <div class="photo"><img src="https://images.pexels.com/photos/3184421/pexels-photo-3184421.jpeg?auto=compress&cs=tinysrgb&h=150" alt="غرف"></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>اتصل بنا</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="الاسم" required>
+        <input type="tel" placeholder="رقم الهاتف" required>
+        <textarea placeholder="رسالتك" rows="4" required></textarea>
+        <button type="submit">أرسل</button>
+    </form>
+    <div class="confirmation" id="confirmation">تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.</div>
+    <p>📍 العنوان: <a href="https://goo.gl/maps/رابط_الخريطة" target="_blank">دار السلامة</a></p>
+    <p>☎️ الهاتف: 71xxxxxxx</p>
+    <p>🌐 البريد الإلكتروني: email@darsalama.tn</p>
+</section>
+
+<footer>
+    © 2026 دار السلامة. كل الحقوق محفوظة.
+</footer>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
